@@ -1,0 +1,29 @@
+/* Retirement Portal specific styles */
+
+/* Hero Section - Override default project styles */
+.hero-section {
+    height: 67vh;
+    width: 100%;
+    background: linear-gradient(to bottom, #184012, #64a6d4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.hero-section .project-title {
+    color: white;
+    text-align: center;
+    opacity: 1;
+    position: static;
+    transform: none;
+}
+
+/* Large width images - 75% of viewport width on larger screens */
+.large-width-img {
+    width: 75vw;
+    height: auto;
+    display: block;
+    margin-left: 50%;
+    transform: translateX(-50%);
+}

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Larry Shen | UI/UX Designer</title>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="favicon/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="favicon/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="favicon/favicon-16x16.png"
+    />
+    <link rel="manifest" href="favicon/site.webmanifest" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="theme.js"></script>
+    <script src="navbar-scroll.js"></script>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand bg-body-tertiary navbar-visible">
+      <div class="container">
+        <div class="row justify-content-center w-100">
+          <div
+            class="col-8 d-none d-md-flex justify-content-between align-items-center"
+          >
+            <a class="navbar-brand" href="#">Larry Shen</a>
+            <div class="navbar-nav">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+              <button class="btn nav-item" id="theme-toggle">
+                <i class="bi bi-sun-fill" id="theme-icon"></i>
+              </button>
+            </div>
+          </div>
+          <div
+            class="col-12 d-flex d-md-none justify-content-between align-items-center"
+          >
+            <a class="navbar-brand" href="#">Larry Shen</a>
+            <div class="navbar-nav">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+              <button class="btn nav-item" id="theme-toggle-mobile">
+                <i class="bi bi-sun-fill" id="theme-icon-mobile"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="bg-body py-5 bio-section">
+      <div class="container px-4">
+        <div class="row justify-content-center gy-4">
+          <div class="col-12 col-md-4 d-flex justify-content-center">
+            <!-- Placeholder avatar image with aspect ratio 1:1 -->
+            <div class="profile-image-container">
+              <img
+                src="img-src/portrait-colored.png"
+                class="rounded-circle object-fit-cover shadow"
+                alt="Profile picture"
+              />
+            </div>
+          </div>
+          <div class="col-12 col-md-4 d-flex align-items-center">
+            <div class="text-center text-md-start">
+              <h1 class="mb-2">Hi, I'm Larry</h1>
+              <p class="lead mb-0">
+                I'm a fullstack engineer turned UI/UX designer. My motivation
+                has been my appreciation for the many innovations that have come
+                with design over recent years and my excitement whenever I
+                interact with good, thoughtful design. I'm happy to share my
+                journey with you here!
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="bg-body-secondary py-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-12 col-lg-8">
+            <div class="card shadow mb-5">
+              <div class="row g-0 flex-column flex-md-row">
+                <div class="col-12 col-md-6">
+                  <img
+                    src="img-src\card-img\nextstop-card-img.png"
+                    class="img-fluid rounded-top rounded-md-start"
+                    alt="Card image"
+                  />
+                </div>
+                <div class="col-12 col-md-6 d-flex">
+                  <div
+                    class="card-body text-center text-md-start d-flex flex-column align-items-center align-items-md-start"
+                  >
+                    <div class="meta mb-2">
+                      <small class="text-muted">MOBILE UI • UX RESEARCH</small>
+                    </div>
+                    <h2 class="card-title">NextStop</h2>
+                    <p class="card-text">
+                      A one-stop shop app designed for parents and students to
+                      access all bus/school transportation related information.
+                    </p>
+                    <a href="projects/nextstop/" class="btn btn-dark"
+                      >View Project</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card shadow mb-5">
+              <div class="row g-0 flex-column flex-md-row">
+                <div class="col-12 col-md-6">
+                  <img
+                    src="img-src\card-img\retirement-portal.png"
+                    class="img-fluid rounded-top rounded-md-start object-fit-cover h-md-100"
+                    alt="Card image"
+                  />
+                </div>
+                <div class="col-12 col-md-6">
+                  <div class="card-body text-center text-md-start">
+                    <div class="meta mb-2">
+                      <small class="text-muted"
+                        >WEB UI • REDESIGN • LAWS OF UX</small
+                      >
+                    </div>
+                    <h2 class="card-title">
+                      Retirement Portal Homepage Redesign
+                    </h2>
+                    <p class="card-text">
+                      A refresh of a company's retirement portal homepage for
+                      improved viewability.
+                    </p>
+                    <a href="projects/retirement-portal/" class="btn btn-dark"
+                      >View Project</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-body-secondary py-5">
+      <div class="container text-center">
+        <span class="fw-bold fs-3">more projects coming soon</span>
+      </div>
+    </footer>
+  </body>
+</html>
